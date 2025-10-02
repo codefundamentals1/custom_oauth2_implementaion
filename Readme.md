@@ -17,15 +17,6 @@ It demonstrates the **Authorization Code Grant Flow** between:
 - Client Backend token exchange
 - Simple HTML frontend
 
----
-
-## 📂 Structure
-├── auth-server/ # Auth codes, tokens
-├── resource-server/ # Verifies JWT, serves data
-├── client-backend/ # Handles callback, token exchange
-├── client-frontend/ # Simple login HTML
-└── README.md
-
 
 ---
 
