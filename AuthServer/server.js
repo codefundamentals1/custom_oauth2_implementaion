@@ -191,14 +191,6 @@ app.post("/token", async (req, res) => {
   res.status(400).send("Unsupported grant_type");
 });
 
-app.post("/authrequest/callback", (req, res) => {
-  res.send("This is login server");
-});
-
-app.post("/authrequest/token", (req, res) => {
-  res.send("This is login server");
-});
-// /auth
 
 app.listen(port, () => {
   console.log("AuthServer is runining at port ", port);

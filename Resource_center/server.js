@@ -11,8 +11,7 @@ makeConnection();
 
 
 app.use('/auth' , Authroute );
-// app.use("/api/dashboard" , DashBoardRoute);
-//thirdypartyauth
+
 app.use('/thirdypartyauth', thirdypartyauthRoute)
 
 app.listen(port ,()=>{
